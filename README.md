@@ -133,13 +133,6 @@ sudo systemctl enable --now campus-auth.timer
 - 脚本会把最近一次被劫持的页面存到 `/tmp/portal_page.html` 方便排查，里面可能带你的内网 IP / MAC，别乱发。
 - 只支持 IPv4 内网门户；IPv6 环境下没验证过。
 
-## 开发与原创声明
-
-- 本项目全部源代码、文档、探测脚本与 Mock 测试均由 **AI（DeepSeek）** 从零编写，未复制任何第三方项目的代码。
-- 设计时只借鉴了公开的常识：锐捷 Ruijie ePortal 的登录接口大致长什么样（`InterFace.do?method=login` / `getServices`，网上有大量同类脚本和公开讨论）。具体到门户的参数、**二次 URL 编码**、**`passwordEncrypt=false`（明文）**、默认 `service` 取值等，都是当时在校园网内对门户页面及其 JS 做只读探测后确认的，过程保留在 `recon/`。
-- 背景：2026-11-26 为一台常驻 Linux 小主机配置校园网自动认证时编写并部署，之后整理成这个仓库。
-- 没有任何第三方依赖，没有遥测，没有联网上报（除了访问你自己配置的探测地址和认证门户）。
-
 ## 许可协议
 
 [CC0 1.0 Universal](LICENSE) — 公有领域贡献，可自由使用、修改、分发，无需署名。
