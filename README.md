@@ -5,6 +5,8 @@
 
 纯 Python 3 标准库，零第三方依赖；配一个 systemd timer 常驻。
 
+> **AI 生成说明**：本仓库的代码、文档和测试均由 AI 生成。
+
 > 实测环境：玩客云（Armbian / Debian 12，armv7l，Python 3.11）+ systemd，某高校的锐捷 ePortal 校园网。
 > 同款锐捷 ePortal 的学校，把 `portal_bases` 改成自己的门户地址（或依赖自动解析）即可。
 
